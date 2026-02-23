@@ -1,0 +1,15 @@
+
+    {
+        "env":
+        {
+            "BASE_URL": "https://www.makemytrip.com",
+            "VISA_URL": "https://visa.makemytrip.com",
+            "VISA_HOVER_URL": "//visa.makemytrip.com/"
+        }, 
+        "urlPatterns": {
+            "selectTraveller": "/visa/visaselecttraveller"
+        },
+        "testData": {
+            "visaTestData": "Framework/test-data/visaModuleData.json"
+        }
+    }
